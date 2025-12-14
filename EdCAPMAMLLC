@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Asset Reclaim Solutions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f7f7;
+      color: #222;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      background: white;
+    }
+    h1, h2 {
+      color: #111;
+    }
+    .hero {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 30px;
+      padding-bottom: 20px;
+    }
+    .cta {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta a {
+      color: white;
+      text-decoration: underline;
+      font-weight: bold;
+    }
+    ul {
+      margin-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>Asset Reclaim Solutions</h1>
+      <p><strong>Recovering hidden value from surplus medical and industrial inventory.</strong></p>
+    </div>
+
+    <h2>What We Do</h2>
+    <p>
+      Asset Reclaim Solutions specializes in identifying, reclaiming, and redeploying underutilized
+      physical assets that organizations often write off or scrap.
+    </p>
+
+    <ul>
+      <li>Surplus medical devices and consumables</li>
+      <li>Obsolete or excess manufacturing inventory</li>
+      <li>Returned dunnage, containers, and logistics materials</li>
+      <li>End-of-life but resellable equipment</li>
+    </ul>
+
+    <h2>How We Work</h2>
+    <p>
+      We assess on-site inventory, identify reclaimable assets, manage compliance considerations,
+      and handle resale or redeployment through vetted secondary markets.
+    </p>
+
+    <p>
+      Our process allows clients to recover value without disrupting operations or internal workflows.
+    </p>
+
+    <h2>Why Companies Work With Us</h2>
+    <ul>
+      <li>Deep background in medical, defense, and industrial logistics</li>
+      <li>Understanding of compliance, traceability, and inventory controls</li>
+      <li>Experience across procurement, warehousing, and asset lifecycle management</li>
+      <li>Aligned incentives — focused on recovered value</li>
+    </ul>
+
+    <div class="cta">
+      <p>Interested in recovering hidden inventory value?</p>
+      <p>Email: <a href="mailto:wealthcig@gmail.com">wealthcig@gmail.com</a></p>
+    </div>
+  </div>
+</body>
+</html>
